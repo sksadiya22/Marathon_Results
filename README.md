@@ -93,6 +93,6 @@ Copy code
 
 ## Author
 
-- Written by: Ramishetty Niharika  
+- Written by: Shaik Sadiya parvin
 - Language: 8086 Assembly  
-- Date: 2025-11-25  
+- Date: 2025-12-02 
