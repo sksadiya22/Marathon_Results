@@ -45,35 +45,9 @@ It simulates a **marathon results tracker**:
 
 ---
 
-## Example Input / Output
+## Example Input / Output Screenshots 
 
-**Input:**
-
-Enter Number of players: 5
-Enter Player Numbers: 7 3 9 1 5
-Enter Times (minutes): 40 10 5 50 30
-
-makefile
-Copy code
-
-**Output:**
-
-After sorting (Player Time):
-9 5
-3 10
-5 30
-7 40
-1 50
-
-Top 3 Winners:
-9 5
-3 10
-5 30
-
-yaml
-Copy code
-
----
+<img width="959" height="653" alt="image" src="https://github.com/user-attachments/assets/b2ba192e-a993-4ab1-844c-3b2d462354af" />
 
 ## Notes
 
@@ -95,4 +69,6 @@ Copy code
 
 - Written by: Shaik Sadiya parvin
 - Language: 8086 Assembly  
-- Date: 2025-12-02 
+- Date: 2025-12-02
+-
+
